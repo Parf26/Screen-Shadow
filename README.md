@@ -43,7 +43,7 @@ Screen Shadow.exe
 
 ## Демонстрация
 
-Перетащите сюда GIF или видео с демонстрацией работы программы.
+https://github.com/user-attachments/assets/5b0231f8-c591-47b0-874b-60250c7236b5
 
 ---
 
